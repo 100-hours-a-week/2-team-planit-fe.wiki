@@ -1,2 +1,2 @@
-- 프로젝트 구조: [FE Wiki](https://github.com/your-org/frontend-repo/wiki)
+- 프로젝트 구조: [FE Wiki](https://github.com/100-hours-a-week/2-team-serviceName-fe/wiki/FE-%EB%A0%88%ED%8F%AC-%EC%9C%84%ED%82%A4)
 - 코드 스타일 가이드: [FE Style Guide](https://github.com/your-org/frontend-repo/wiki/Style-Guide)
